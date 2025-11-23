@@ -1,0 +1,33 @@
+.post-card {
+  padding: 16px;
+  background: #fffbea;
+  border-radius: 10px;
+  border: 1px solid #f87171;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: auto;
+  height: fit-content;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Inner spacing for content inside each post item */
+.post-item > * {
+  padding: 12px 14px;
+}
+
+/* Section spacing */
+.posts-section {
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.posts-nav {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
