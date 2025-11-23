@@ -1,0 +1,110 @@
+.user-card {
+  width: 280px;
+  padding: 20px;
+  margin: 16px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  font-size: 0.95rem;
+  line-height: 1.4;
+  background: radial-gradient(circle at 25% 25%, #fce1ec 0%, #d6e6f9 100%);
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.user-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.user-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: red;
+}
+
+.user-card p {
+  margin: 4px 0;
+  color: #374151;
+}
+
+.user-card strong {
+  color: #111827;
+}
+
+.user-card button {
+  margin-top: 12px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  background: #111827;
+  color: #f9fafb;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.user-card button:hover {
+  background: #1f2937;
+  transform: translateY(-2px);
+}
+
+.expanded-card {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+.posts-section {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px dashed #d1d5db;
+}
+
+.posts-nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.posts-nav button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #374151;
+  color: #f9fafb;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.posts-nav button:hover {
+  background: #111827;
+}
+
+/* Shows exactly 3 posts, only via Left/Right buttons */
+.posts-list {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+  overflow: hidden;
+  touch-action: none;
+  overscroll-behavior: none; /* prevent overscroll */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.posts-list::-webkit-scrollbar {
+  display: none;
+}
+
+.post-item {
+  flex: 0 0 calc((100% - 32px) / 3);
+  list-style: none;
+}
+
+.users-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
